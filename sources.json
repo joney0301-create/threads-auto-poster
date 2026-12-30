@@ -28,30 +28,64 @@
     "category": "Office"
   },
   {
-    "id": "16_ikx3mzul",
-    "title": "戸塚のオフィス",
+    "id": "w3_5tjox-wf6",
+    "title": "中華ekubo",
     "location": "",
-    "image_url": "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
+    "image_url": "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/8a2fdee605ca49f1b0a6144586530395/DSC07301.jpeg",
     "all_image_urls": [
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a0c359585c914384ac0880568f2a50af/COLOHU_totsuka_16.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1c6687be1e4d49458287a607d779b216/COLOHU_totsuka_17.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f831c07e8ddd4458af28225c05fc132c/COLOHU_totsuka_12.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/bf1fe56be5444c42b88fb3d44aaef024/COLOHU_totsuka_7.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3af08e82fca840f59e2ef3c2525b338f/COLOHU_totsuka_1.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/05bc2ccd7db94cd18e15ba696b3b9450/COLOHU_totsuka_3.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/61f571c7035c49af84b5b6f93b9fbd63/COLOHU_totsuka_14.jpg"
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/8a2fdee605ca49f1b0a6144586530395/DSC07301.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/9f4b54aae2754f63be2130c821841579/DSC07306.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/eb2b5d4143ff4ddcbafb84d65b7ba7d0/DSC07287.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f1ee871e9cf14d1f9d93dce81381bbee/DSC07183.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/80d58b03b0144775a7b482f8ae9a662d/DSC07185.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f2933fdbfc6f402bbdc6245c28d1a6c4/DSC07256.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/140b008606f64f309d7f35761f038e7e/DSC07316.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a90c5efaaae44f9f966b3437037d4b99/DSC07272.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/2123b5f5e3d143c9b26bea5010af234e/DSC07275.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a4f9b328a0c04f239c7ad6fd9d94393d/DSC07364.jpeg"
     ],
     "carousel_image_urls": [
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a0c359585c914384ac0880568f2a50af/COLOHU_totsuka_16.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1c6687be1e4d49458287a607d779b216/COLOHU_totsuka_17.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f831c07e8ddd4458af28225c05fc132c/COLOHU_totsuka_12.jpg"
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/8a2fdee605ca49f1b0a6144586530395/DSC07301.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/9f4b54aae2754f63be2130c821841579/DSC07306.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/eb2b5d4143ff4ddcbafb84d65b7ba7d0/DSC07287.jpeg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f1ee871e9cf14d1f9d93dce81381bbee/DSC07183.jpeg"
     ],
-    "source_url": "https://colohu.com/project/16_ikx3mzul/",
-    "description": "神奈川県横浜市に計画した、オフィス移転に伴う内装計画である。",
-    "topic_hint": "内と外の境界の作り方",
-    "category": "Office"
+    "source_url": "https://colohu.com/project/w3_5tjox-wf6/",
+    "description": "神奈川県川崎市の登戸に計画した中華ekuboの内装計画である。施主からは一品一品こだわりの創作料理を提供し、訪れるお客さんとの会話が自然に生まれるような居心地のよい店にしたいという要望があった。そこで路面店であることを活かし、街と店、厨房と客席の境界を緩やかにつなぐことを試みた。通りに面する外部サッシは木を格子状に組み、色違いのタイルを張った腰壁をなるべく低く抑えることで、調理の風景や店内の賑わいが街へ伝わる構成とした。中の様子が感じられることで、初めての人でも入りやすい店構えを意図している。内部は天井のコンクリート躯体を現しとし、厨房の収納も天井から吊る形とすることで開放的な天井高を保ったまま見通しのよいオープンキッチンとした。カウンター席とベンチ席を通路の両側に配置し、合理的に客席数を確保しながら開放感のある空間を目指した。またコンクリートの荒々しい質感に対して、柔らかな色合いの壁や木、タイルを重ねることでこれまで男性イメージが強かった中華の印象を和らげ、女性にも親しみやすい雰囲気の印象をつくっている。つくる人と食べる人、そして街を行き交う人が互いの気配を感じられること。本計画はその心地よい距離感をデザインする試みである。",
+    "topic_hint": "素材選定の理由(木・コンクリート・鉄など)",
+    "category": "Shop"
+  },
+  {
+    "id": "l8cxh94hdkwo",
+    "title": "煙間 天神大名店",
+    "location": "",
+    "image_url": "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
+    "all_image_urls": [
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1adca24fbbd34b86824037a0a1d4e3ce/20260217small_0002.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/80624bcb85074047b09d449da3668f15/20260217small_0004.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0ae326b635584a38b0b85413e6edcb87/20260217small_0005.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/111c0f5aa6194fdcbae9fae59450846a/20260217small_0007.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0c4c8e44dc8b4d9dba06dcd2afec5f34/20260217small_0008.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1264c3b7602d4d22a23d17e34f6206dd/20260217small_0019.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/5303da11014b416884c91fe786f8088b/20260217small_0010.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/ea3036e14a4d43fb82116c354b346fc4/20260217small_0014.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/352b57d0cd5c4d50a6c5782c34e4a18c/20260217small_0022.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/c12d34cd16c544ec8bf8cf47f056427a/20260217small_0033.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0e9d72fd958c45f3a074ad3fa276cbd1/20260217small_0035.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/b688f68561404bfca89e92a0b525a70a/20260217small_0044.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/632f7d6a68aa416fbd8e8a40415fc98e/20260217small_0021.jpg"
+    ],
+    "carousel_image_urls": [
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1adca24fbbd34b86824037a0a1d4e3ce/20260217small_0002.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/80624bcb85074047b09d449da3668f15/20260217small_0004.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0ae326b635584a38b0b85413e6edcb87/20260217small_0005.jpg"
+    ],
+    "source_url": "https://colohu.com/project/l8cxh94hdkwo/",
+    "description": "福岡県福岡市に計画したシーシャバーの内装である。本計画ではストリングカーテンを用いて客席と通路を緩やかに区切り、空間に連続性を持たせる構成とした。カーテンは一筆書きのように空間全体を巡り、明確な壁を設けることなく領域を分節する。その境界は曖昧でありながらも視線の抜けや光の重なりによって、適度な距離感と居場所性を生み出している。半個室のようでありながら完全には閉じないその構成は、利用者同士の気配を感じさせつつ個々の時間を確保するための装置として機能する。またストリングカーテンの内外で天井仕上げを切り替え、通路側はメタリック塗装とすることで光を柔らかく反射させ空間に広がりとオープンな印象を与えている。一方で客席側は漆黒で仕上げ、光を抑えることで落ち着きのある滞在空間を形成した。柔らかく仕切られた境界と素材の違いが重なり合うことで、空間に奥行きと変化のある体験を生み出している。",
+    "topic_hint": "素材選定の理由(木・コンクリート・鉄など)",
+    "category": "Shop"
   },
   {
     "id": "53u1kih-1l8",
@@ -86,38 +120,6 @@
     "description": "兵庫県神戸市に計画した就労支援施設B型オフィスの内装計画である。本計画では作業訓練室を単なる作業の場として閉じるのではなく、街に対してひらかれた場として計画することを試みた。そこでビニールカーテンによって内外の境界を緩やかに設定することで空間の開閉を柔軟に切り替えられる構成とした。カーテンを閉じた状態では落ち着いた作業環境を確保しつつ、開放時には活動が街へとにじみ出し外部との関係が緩やかになる。物品の販売や小規模なイベントなど、用途を限定せずその時々の使い方によって空間の使われ方が更新されていくことを意図している。また天井にはポリカーボネート板をルーバー状に配置し、外光を柔らかく拡散させながら街並みや人の動きを反射させながら空間に引き込み、光や気配を通して内外が連続する環境を目指している。また既存の状況を可能な限り活かしながらコストバランスを調整し過度に閉じることのない余白のある空間を目指した。就労の場でありながら地域と関係を持ち続ける場所であること。本計画は空間を分けるのではなく、内と外の関係性そのものをデザインする試みである。",
     "topic_hint": "内と外の境界の作り方",
     "category": "Office"
-  },
-  {
-    "id": "l8cxh94hdkwo",
-    "title": "煙間 天神大名店",
-    "location": "",
-    "image_url": "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
-    "all_image_urls": [
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1adca24fbbd34b86824037a0a1d4e3ce/20260217small_0002.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/80624bcb85074047b09d449da3668f15/20260217small_0004.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0ae326b635584a38b0b85413e6edcb87/20260217small_0005.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/111c0f5aa6194fdcbae9fae59450846a/20260217small_0007.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0c4c8e44dc8b4d9dba06dcd2afec5f34/20260217small_0008.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1264c3b7602d4d22a23d17e34f6206dd/20260217small_0019.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/5303da11014b416884c91fe786f8088b/20260217small_0010.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/ea3036e14a4d43fb82116c354b346fc4/20260217small_0014.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/352b57d0cd5c4d50a6c5782c34e4a18c/20260217small_0022.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/c12d34cd16c544ec8bf8cf47f056427a/20260217small_0033.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0e9d72fd958c45f3a074ad3fa276cbd1/20260217small_0035.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/b688f68561404bfca89e92a0b525a70a/20260217small_0044.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/632f7d6a68aa416fbd8e8a40415fc98e/20260217small_0021.jpg"
-    ],
-    "carousel_image_urls": [
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3294c772ae2b4aad8795474515339070/20260217small_0001.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1adca24fbbd34b86824037a0a1d4e3ce/20260217small_0002.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/80624bcb85074047b09d449da3668f15/20260217small_0004.jpg",
-      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/0ae326b635584a38b0b85413e6edcb87/20260217small_0005.jpg"
-    ],
-    "source_url": "https://colohu.com/project/l8cxh94hdkwo/",
-    "description": "福岡県福岡市に計画したシーシャバーの内装である。本計画ではストリングカーテンを用いて客席と通路を緩やかに区切り、空間に連続性を持たせる構成とした。カーテンは一筆書きのように空間全体を巡り、明確な壁を設けることなく領域を分節する。その境界は曖昧でありながらも視線の抜けや光の重なりによって、適度な距離感と居場所性を生み出している。半個室のようでありながら完全には閉じないその構成は、利用者同士の気配を感じさせつつ個々の時間を確保するための装置として機能する。またストリングカーテンの内外で天井仕上げを切り替え、通路側はメタリック塗装とすることで光を柔らかく反射させ空間に広がりとオープンな印象を与えている。一方で客席側は漆黒で仕上げ、光を抑えることで落ち着きのある滞在空間を形成した。柔らかく仕切られた境界と素材の違いが重なり合うことで、空間に奥行きと変化のある体験を生み出している。",
-    "topic_hint": "素材選定の理由(木・コンクリート・鉄など)",
-    "category": "Shop"
   },
   {
     "id": "ono345ia8",
@@ -175,6 +177,32 @@
     ],
     "source_url": "https://colohu.com/project/rcfd67p30/",
     "description": "大阪市淀川区のオフィス移転に伴う内装計画である。これまでのオフィスは、執務に特化した空間構成だったため、自然なコミュニケーションが生まれにくい課題があった。そこで今回は、空間の中心に“ステップラウンジ”を設けることで、人が集まり自然に会話が生まれるような新しいオフィスのかたちを計画した。ラウンジは円の形によって居場所がつくられ、腰掛けやすい高さに設定することで、自然と人が寄りつきスタッフ同士のコミュニケーションが偶発的に生まれるようなデザインとしている。靴を脱いで過ごせる座敷のようなスペース、カジュアルな打ち合わせや立ち作業にも使えるカウンタースペースを組み込み、ワークスタイルに応じた多様な使い方ができるよう計画した。床仕上げは、極力コストを抑えるためにも既存のタイルカーペットを活かしつつ、一部を円形に切り替えることで空間にやわらかさとリズムを与えた。また天井にも対応するように円形の抜きや塗装のアクセントを加えることで、空間全体に統一感と遊び心をもたらしている。空間の中心に生まれたこの\"ステップラウンジ\"が、働く人々の関係性をやわらかくつなぎ直す新しいオフィスの核となることを目指した。",
+    "topic_hint": "内と外の境界の作り方",
+    "category": "Office"
+  },
+  {
+    "id": "16_ikx3mzul",
+    "title": "戸塚のオフィス",
+    "location": "",
+    "image_url": "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
+    "all_image_urls": [
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a0c359585c914384ac0880568f2a50af/COLOHU_totsuka_16.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1c6687be1e4d49458287a607d779b216/COLOHU_totsuka_17.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f831c07e8ddd4458af28225c05fc132c/COLOHU_totsuka_12.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/bf1fe56be5444c42b88fb3d44aaef024/COLOHU_totsuka_7.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/3af08e82fca840f59e2ef3c2525b338f/COLOHU_totsuka_1.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/05bc2ccd7db94cd18e15ba696b3b9450/COLOHU_totsuka_3.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/61f571c7035c49af84b5b6f93b9fbd63/COLOHU_totsuka_14.jpg"
+    ],
+    "carousel_image_urls": [
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/641740c953a04224b404bef5b29c7a35/COLOHU_totsuka_15.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/a0c359585c914384ac0880568f2a50af/COLOHU_totsuka_16.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/1c6687be1e4d49458287a607d779b216/COLOHU_totsuka_17.jpg",
+      "https://images.microcms-assets.io/assets/0870e531c28a4ba5b3a0184e144ff2ed/f831c07e8ddd4458af28225c05fc132c/COLOHU_totsuka_12.jpg"
+    ],
+    "source_url": "https://colohu.com/project/16_ikx3mzul/",
+    "description": "神奈川県横浜市に計画した、オフィス移転に伴う内装計画である。",
     "topic_hint": "内と外の境界の作り方",
     "category": "Office"
   },
